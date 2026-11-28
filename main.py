@@ -36,8 +36,6 @@ def main():
 
         print("input tidak valid, silahkan mengisi ulang kembali \n")
 
-    print("")
-
     print("Mohon tunggu beberapa saat .... \n")
     time.sleep(5)
 
