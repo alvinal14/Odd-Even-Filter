@@ -30,7 +30,7 @@ def main():
             maxNumber = int(maxNumber)
 
             if minNumber >= maxNumber:
-                print("angka minimal tidak boleh lebih kecil atau sama dengan angka maksimal")
+                print("angka minimal tidak boleh lebih besar atau sama dengan angka maksimal \n")
                 continue
             break
 
